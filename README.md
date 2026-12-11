@@ -34,3 +34,6 @@ Week 1 Python and Data Engineering weekly assessment.
 
 <!-- conflict marker for the README merge exercise -->
 Analysis setup and findings are documented above.
+
+## Team note
+The analysis notebook is the main deliverable.
