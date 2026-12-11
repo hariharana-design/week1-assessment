@@ -34,3 +34,6 @@ Week 1 Python and Data Engineering weekly assessment.
 
 <!-- conflict marker for the README merge exercise -->
 Analysis setup and findings are documented above.
+
+## Team note
+The exported Python script is also included.
