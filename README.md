@@ -32,8 +32,7 @@ Week 1 Python and Data Engineering weekly assessment.
 - `src/`: Python export of the notebook.
 - `reports/`: generated chart images.
 
-<!-- conflict marker for the README merge exercise -->
-Analysis setup and findings are documented above.
 
-## Team note
-The analysis notebook is the main deliverable.
+## Team notes
+- The analysis notebook is the main deliverable.
+- The exported Python script is also included.
